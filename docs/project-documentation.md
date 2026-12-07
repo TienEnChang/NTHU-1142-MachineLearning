@@ -1,6 +1,6 @@
 # Project Documentation for NTHU-1142-MachineLearning
 
-This guide contains detailed methods, operating instructions, and reproduction notes moved out of the portfolio README. Research descriptions follow the linked presentation; Results uses the final saved pipeline statistics and notes the difference from the presentation. Execution instructions describe the current repository implementation.
+This guide contains detailed methods, operating instructions, and reproduction notes moved out of the portfolio README. Research descriptions, feature interpretation, and discussion follow the linked presentation. Predictive-performance statistics use the final saved pipeline output, with the version difference noted in Results. Execution instructions describe the current repository implementation.
 
 [Return to the README](../README.md)
 
@@ -34,7 +34,11 @@ The final model statistics saved in [the pipeline output](https://github.com/Tie
 
 Township-specific trends perform best for natural growth; imputed HistGBDT is the strongest feature-based model. All five social-growth configurations have negative test R². Unimputed HistGBDT performs best among them, but migration prediction remains weak in the held-out year.
 
-**Version note:** these final statistics differ from those shown in the [project presentation](https://canva.link/o5mf29ntrjlospm), which is retained for the research background and presentation of the study.
+**Feature interpretation (presentation version):** the SHAP analysis ranks industry, elementary-school education, junior-high-school education, income, and medical facilities as the five most important feature groups for natural-growth predictions. The presentation limits this interpretation to natural growth because migration prediction is too weak to support a meaningful feature interpretation. These rankings refer to the presentation version, rather than a new SHAP analysis of the final pipeline models.
+
+**Interpretation limit:** the presentation discusses short-term changes in employment opportunities, housing supply, transport infrastructure, and local policy as possible factors missing from the annual township data. Their role in the weak migration predictions remains a proposed explanation to investigate.
+
+**Version note:** these final statistics differ from those shown in the [project presentation](https://canva.link/o5mf29ntrjlospm), which provides the research background, feature interpretation, and discussion of the study.
 
 ## Getting Started
 
