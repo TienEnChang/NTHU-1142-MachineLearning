@@ -48,7 +48,6 @@ Outputs are written to `panel_data/`. See the [complete workflow and plotting in
 - **Scripts and outputs:** [script purposes, directory guide, and expected files](docs/project-documentation.md#scripts-and-outputs).
 - **Figure generation:** [plotting commands and additional dependencies](docs/project-documentation.md#additional-figure-commands).
 - **Core implementation:** [panel construction](https://github.com/TienEnChang/NTHU-1142-MachineLearning/blob/master/scripts/extract_75_variable_panel_from_raw.py) and [model evaluation](https://github.com/TienEnChang/NTHU-1142-MachineLearning/blob/master/scripts/run_five_model_pipeline_from_75_panel.py).
-- **Historical instructions:** [original README](docs/archive/README-original.md).
 
 ## Resources
 

@@ -91,7 +91,7 @@ Run the extraction script before the model pipeline. Plotting reads the generate
 | --- | --- | --- |
 | `extract_75_variable_panel_from_raw.py` | Assemble the panel and data checks | `panel_data/panel_region_year_2016_2023_75_variables_from_raw.csv` and its extraction report |
 | `run_five_model_pipeline_from_75_panel.py` | Evaluate both targets | `panel_data/five_model_pipeline_from_75_panel.csv` and its model report |
-| `generate_plots.py` | Draw model comparisons and the stored SHAP summary | Natural-growth, social-growth, and SHAP figures |
+| `generate_plots.py` | Draw model comparisons and the stored SHAP summary | `figures/natural_growth_rate_model_results`, `figures/social_growth_rate_model_results`, and `figures/shap_block_importance`, each as `.png` and `.pdf` |
 | `generate_geographic_maps.py` | Draw geographic distributions | `figures/eda_geographic_distribution.png` and `.pdf` |
 | `generate_growth_rate_violinplots.py` | Draw annual distributions | `figures/eda_annual_distribution.png` and `.pdf` |
 | `generate_scatter_plot.py` | Compare natural and social growth | `figures/eda_scatter.png` and `.pdf` |
@@ -100,7 +100,3 @@ Run the extraction script before the model pipeline. Plotting reads the generate
 `raw_data/` holds source data; `panel_data/` holds prepared data, metrics, and checks; `figures/` holds plots. The model pipeline writes its own CSV and report; it does not generate the separately stored `natural_and_social_growth_rate_metrics.csv`.
 
 Core data and modeling dependencies are NumPy, pandas, and scikit-learn. Figure generation additionally uses Matplotlib, SciPy, seaborn, GeoPandas, and requests. The complete plotting sequence appears under [Additional Figure Commands](#additional-figure-commands).
-
-## Original Project Notes
-
-The [original root README](archive/README-original.md) from the initial review snapshot is preserved unchanged for historical reference. It may describe different experiment settings or older results; use the current README and the version notes here for the current summary.
